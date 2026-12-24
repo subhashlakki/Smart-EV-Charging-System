@@ -34,17 +34,15 @@ git clone https://github.com
 cd Smart-EV-Charging-System/backend
 
 2. Update your MySQL username and password in src/main/resources/application.properties:
-properties
 spring.datasource.url=jdbc:mysql://localhost:3306/ev_charging_db
 spring.datasource.username=root
 spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
 
 3. Run with Maven:
-bash
 mvn spring-boot:run
 
 Contact
 Subhash Lakki
-GitHub: //github.com
+GitHub: https://github.com
 Email: lakkisubhash21@gmail.com
